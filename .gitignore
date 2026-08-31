@@ -1,0 +1,11 @@
+# Python 运行产生的缓存，不需要上传
+__pycache__/
+*.pyc
+
+# 虚拟环境
+venv/
+.venv/
+
+# 编辑器配置
+.vscode/
+.idea/
